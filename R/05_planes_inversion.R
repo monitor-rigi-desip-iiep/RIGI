@@ -281,7 +281,8 @@ planes_sector_colors <- function(sectors) {
     "Petróleo y Gas" = "#0F766E",
     "Minería" = "#7C3AED",
     "Siderurgia" = "#BE123C",
-    "Infraestructura" = "#2563EB"
+    "Infraestructura" = "#2563EB",
+    "Tecnología" = "#65A30D"
   )
 
   fallback <- c(
@@ -443,7 +444,8 @@ make_planes_inversion_module <- function(data) {
               htmltools::div(
                 id = "plans-subsector-options",
                 lapply(subsectors, function(x) {
-                  make_planes_checkbox("planes-subsector", x, x, "plans-subsector-option")
+                  label <- if (identical(x, "tecnologia")) "Tecnología" else x
+                  make_planes_checkbox("planes-subsector", x, label, "plans-subsector-option")
                 })
               )
             )
@@ -521,7 +523,11 @@ make_planes_inversion_module <- function(data) {
       htmltools::tags$p(
         class = "plans-open-data",
         htmltools::strong("Datos abiertos. "),
-        "La base de planes de inversión se encuentra disponible para su descarga en formatos XLSX y CSV."
+        paste(
+          "La base de planes de inversión se encuentra disponible para su descarga en formatos XLSX y CSV.",
+          "Los totales se calculan sumando los montos informados para cada subsector, dado que,",
+          "en algunos casos, esa suma difiere del total publicado en el sitio oficial del RIGI."
+        )
       ),
       htmltools::tags$p(
         class = "plans-source",

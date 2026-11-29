@@ -1398,7 +1398,17 @@ make_rigi_milestones_timeline <- function(data, initially_visible = 4L) {
     "Decreto 748/2026 · Infraestructura ferroviaria",
     "Se modifica la reglamentación del RIGI para precisar el tratamiento de intervenciones e inversiones sobre infraestructura ferroviaria.",
     "El Decreto 748/2026 modifica el Decreto 749/2024. Precisa qué intervenciones sobre infraestructura ferroviaria preexistente pueden considerarse construcción y en qué condiciones una inversión puede configurar una ampliación por aumento verificable de la capacidad de transporte.",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/345955/20260818"
+    "https://www.boletinoficial.gob.ar/detalleAviso/primera/345955/20260818",
+    as.Date("2026-11-16"),
+    "Decreto 1366/2026 · Modificación de la reglamentación del RIGI",
+    "Se modifica el Decreto 749/2024 en materia de proveedores locales, plazos para alcanzar la inversión mínima, reorganización de Vehículos de Proyecto Único (VPU) y acceso al mercado de cambios.",
+    paste(
+      "Para las personas jurídicas, la definición de proveedor local se basa en su constitución y domicilio en el país.",
+      "Se precisa el criterio para fijar la fecha límite de inversión mínima en activos computables.",
+      "Se habilita, con autorización previa, la reorganización de sucursales dedicadas sin alterar la fecha original de adhesión.",
+      "También se amplía el conjunto de sujetos cuyas divisas pueden computarse para el acceso al mercado de cambios, bajo los requisitos de afectación al proyecto, registro y trazabilidad."
+    ),
+    "https://www.boletinoficial.gob.ar/detalleAviso/primera/350325/20261116"
   )
 
   normative_entries <- lapply(

@@ -1,269 +1,331 @@
 anio,sector,subsector,monto_mill_usd,sector_total_mill_usd,total_anual_mill_usd,fuente
-2024,Energía Eléctrica,Energía Eléctrica,37,37,628,https://www.argentina.gob.ar/economia/rigi
-2024,Infraestructura,Puerto,0,0,628,https://www.argentina.gob.ar/economia/rigi
-2024,Minería,Cobre,124,542,628,https://www.argentina.gob.ar/economia/rigi
-2024,Minería,Litio,374,542,628,https://www.argentina.gob.ar/economia/rigi
-2024,Minería,Oro y Plata,44,542,628,https://www.argentina.gob.ar/economia/rigi
-2024,Petróleo y Gas,Midstream,34,49,628,https://www.argentina.gob.ar/economia/rigi
-2024,Petróleo y Gas,Upstream,15,49,628,https://www.argentina.gob.ar/economia/rigi
-2024,Siderurgia,Siderurgia,0,0,628,https://www.argentina.gob.ar/economia/rigi
-2025,Energía Eléctrica,Energía Eléctrica,252,252,4172,https://www.argentina.gob.ar/economia/rigi
-2025,Infraestructura,Puerto,92,92,4172,https://www.argentina.gob.ar/economia/rigi
-2025,Minería,Cobre,440,1493,4172,https://www.argentina.gob.ar/economia/rigi
-2025,Minería,Litio,948,1493,4172,https://www.argentina.gob.ar/economia/rigi
-2025,Minería,Oro y Plata,105,1493,4172,https://www.argentina.gob.ar/economia/rigi
-2025,Petróleo y Gas,Midstream,1574,2253,4172,https://www.argentina.gob.ar/economia/rigi
-2025,Petróleo y Gas,Upstream,679,2253,4172,https://www.argentina.gob.ar/economia/rigi
-2025,Siderurgia,Siderurgia,82,82,4172,https://www.argentina.gob.ar/economia/rigi
-2026,Energía Eléctrica,Energía Eléctrica,162,162,7654,https://www.argentina.gob.ar/economia/rigi
-2026,Infraestructura,Puerto,74,74,7654,https://www.argentina.gob.ar/economia/rigi
-2026,Minería,Cobre,1013,2630,7654,https://www.argentina.gob.ar/economia/rigi
-2026,Minería,Litio,1358,2630,7654,https://www.argentina.gob.ar/economia/rigi
-2026,Minería,Oro y Plata,259,2630,7654,https://www.argentina.gob.ar/economia/rigi
-2026,Petróleo y Gas,Fertilizantes,527,4658,7654,https://www.argentina.gob.ar/economia/rigi
-2026,Petróleo y Gas,Midstream,2348,4658,7654,https://www.argentina.gob.ar/economia/rigi
-2026,Petróleo y Gas,Upstream,1783,4658,7654,https://www.argentina.gob.ar/economia/rigi
-2026,Siderurgia,Siderurgia,130,130,7654,https://www.argentina.gob.ar/economia/rigi
-2027,Energía Eléctrica,Energía Eléctrica,36,36,7810,https://www.argentina.gob.ar/economia/rigi
-2027,Infraestructura,Puerto,64,64,7810,https://www.argentina.gob.ar/economia/rigi
-2027,Minería,Cobre,2474,3987,7810,https://www.argentina.gob.ar/economia/rigi
-2027,Minería,Litio,1141,3987,7810,https://www.argentina.gob.ar/economia/rigi
-2027,Minería,Oro y Plata,372,3987,7810,https://www.argentina.gob.ar/economia/rigi
-2027,Petróleo y Gas,Fertilizantes,578,3657,7810,https://www.argentina.gob.ar/economia/rigi
-2027,Petróleo y Gas,Midstream,1090,3657,7810,https://www.argentina.gob.ar/economia/rigi
-2027,Petróleo y Gas,Upstream,1989,3657,7810,https://www.argentina.gob.ar/economia/rigi
-2027,Siderurgia,Siderurgia,66,66,7810,https://www.argentina.gob.ar/economia/rigi
-2028,Energía Eléctrica,Energía Eléctrica,0,0,8727,https://www.argentina.gob.ar/economia/rigi
-2028,Infraestructura,Puerto,24,24,8727,https://www.argentina.gob.ar/economia/rigi
-2028,Minería,Cobre,3730,4859,8727,https://www.argentina.gob.ar/economia/rigi
-2028,Minería,Litio,749,4859,8727,https://www.argentina.gob.ar/economia/rigi
-2028,Minería,Oro y Plata,380,4859,8727,https://www.argentina.gob.ar/economia/rigi
-2028,Petróleo y Gas,Fertilizantes,1175,3836,8727,https://www.argentina.gob.ar/economia/rigi
-2028,Petróleo y Gas,Midstream,818,3836,8727,https://www.argentina.gob.ar/economia/rigi
-2028,Petróleo y Gas,Upstream,1843,3836,8727,https://www.argentina.gob.ar/economia/rigi
-2028,Siderurgia,Siderurgia,8,8,8727,https://www.argentina.gob.ar/economia/rigi
-2029,Energía Eléctrica,Energía Eléctrica,0,0,6488,https://www.argentina.gob.ar/economia/rigi
-2029,Infraestructura,Puerto,21,21,6488,https://www.argentina.gob.ar/economia/rigi
-2029,Minería,Cobre,3531,3966,6488,https://www.argentina.gob.ar/economia/rigi
-2029,Minería,Litio,229,3966,6488,https://www.argentina.gob.ar/economia/rigi
-2029,Minería,Oro y Plata,206,3966,6488,https://www.argentina.gob.ar/economia/rigi
-2029,Petróleo y Gas,Fertilizantes,413,2501,6488,https://www.argentina.gob.ar/economia/rigi
-2029,Petróleo y Gas,Midstream,685,2501,6488,https://www.argentina.gob.ar/economia/rigi
-2029,Petróleo y Gas,Upstream,1403,2501,6488,https://www.argentina.gob.ar/economia/rigi
-2029,Siderurgia,Siderurgia,0,0,6488,https://www.argentina.gob.ar/economia/rigi
-2030,Energía Eléctrica,Energía Eléctrica,0,0,5975,https://www.argentina.gob.ar/economia/rigi
-2030,Infraestructura,Puerto,2,2,5975,https://www.argentina.gob.ar/economia/rigi
-2030,Minería,Cobre,3497,3724,5975,https://www.argentina.gob.ar/economia/rigi
-2030,Minería,Litio,190,3724,5975,https://www.argentina.gob.ar/economia/rigi
-2030,Minería,Oro y Plata,37,3724,5975,https://www.argentina.gob.ar/economia/rigi
-2030,Petróleo y Gas,Midstream,685,2249,5975,https://www.argentina.gob.ar/economia/rigi
-2030,Petróleo y Gas,Upstream,1564,2249,5975,https://www.argentina.gob.ar/economia/rigi
-2030,Siderurgia,Siderurgia,0,0,5975,https://www.argentina.gob.ar/economia/rigi
-2031,Energía Eléctrica,Energía Eléctrica,0,0,4354,https://www.argentina.gob.ar/economia/rigi
-2031,Infraestructura,Puerto,0,0,4354,https://www.argentina.gob.ar/economia/rigi
-2031,Minería,Cobre,1923,2282,4354,https://www.argentina.gob.ar/economia/rigi
-2031,Minería,Litio,339,2282,4354,https://www.argentina.gob.ar/economia/rigi
-2031,Minería,Oro y Plata,20,2282,4354,https://www.argentina.gob.ar/economia/rigi
-2031,Petróleo y Gas,Midstream,685,2072,4354,https://www.argentina.gob.ar/economia/rigi
-2031,Petróleo y Gas,Upstream,1387,2072,4354,https://www.argentina.gob.ar/economia/rigi
-2031,Siderurgia,Siderurgia,0,0,4354,https://www.argentina.gob.ar/economia/rigi
-2032,Energía Eléctrica,Energía Eléctrica,0,0,2700,https://www.argentina.gob.ar/economia/rigi
-2032,Infraestructura,Puerto,0,0,2700,https://www.argentina.gob.ar/economia/rigi
-2032,Minería,Cobre,201,606,2700,https://www.argentina.gob.ar/economia/rigi
-2032,Minería,Litio,384,606,2700,https://www.argentina.gob.ar/economia/rigi
-2032,Minería,Oro y Plata,21,606,2700,https://www.argentina.gob.ar/economia/rigi
-2032,Petróleo y Gas,Midstream,685,2094,2700,https://www.argentina.gob.ar/economia/rigi
-2032,Petróleo y Gas,Upstream,1409,2094,2700,https://www.argentina.gob.ar/economia/rigi
-2032,Siderurgia,Siderurgia,0,0,2700,https://www.argentina.gob.ar/economia/rigi
-2033,Energía Eléctrica,Energía Eléctrica,0,0,2102,https://www.argentina.gob.ar/economia/rigi
-2033,Infraestructura,Puerto,0,0,2102,https://www.argentina.gob.ar/economia/rigi
-2033,Minería,Cobre,106,195,2102,https://www.argentina.gob.ar/economia/rigi
-2033,Minería,Litio,75,195,2102,https://www.argentina.gob.ar/economia/rigi
-2033,Minería,Oro y Plata,14,195,2102,https://www.argentina.gob.ar/economia/rigi
-2033,Petróleo y Gas,Midstream,689,1907,2102,https://www.argentina.gob.ar/economia/rigi
-2033,Petróleo y Gas,Upstream,1218,1907,2102,https://www.argentina.gob.ar/economia/rigi
-2033,Siderurgia,Siderurgia,0,0,2102,https://www.argentina.gob.ar/economia/rigi
-2034,Energía Eléctrica,Energía Eléctrica,0,0,2154,https://www.argentina.gob.ar/economia/rigi
-2034,Infraestructura,Puerto,0,0,2154,https://www.argentina.gob.ar/economia/rigi
-2034,Minería,Cobre,229,247,2154,https://www.argentina.gob.ar/economia/rigi
-2034,Minería,Litio,0,247,2154,https://www.argentina.gob.ar/economia/rigi
-2034,Minería,Oro y Plata,18,247,2154,https://www.argentina.gob.ar/economia/rigi
-2034,Petróleo y Gas,Midstream,693,1907,2154,https://www.argentina.gob.ar/economia/rigi
-2034,Petróleo y Gas,Upstream,1214,1907,2154,https://www.argentina.gob.ar/economia/rigi
-2034,Siderurgia,Siderurgia,0,0,2154,https://www.argentina.gob.ar/economia/rigi
-2035,Energía Eléctrica,Energía Eléctrica,0,0,2023,https://www.argentina.gob.ar/economia/rigi
-2035,Infraestructura,Puerto,0,0,2023,https://www.argentina.gob.ar/economia/rigi
-2035,Minería,Cobre,119,141,2023,https://www.argentina.gob.ar/economia/rigi
-2035,Minería,Litio,0,141,2023,https://www.argentina.gob.ar/economia/rigi
-2035,Minería,Oro y Plata,22,141,2023,https://www.argentina.gob.ar/economia/rigi
-2035,Petróleo y Gas,Midstream,698,1882,2023,https://www.argentina.gob.ar/economia/rigi
-2035,Petróleo y Gas,Upstream,1184,1882,2023,https://www.argentina.gob.ar/economia/rigi
-2035,Siderurgia,Siderurgia,0,0,2023,https://www.argentina.gob.ar/economia/rigi
-2036,Energía Eléctrica,Energía Eléctrica,0,0,1872,https://www.argentina.gob.ar/economia/rigi
-2036,Infraestructura,Puerto,0,0,1872,https://www.argentina.gob.ar/economia/rigi
-2036,Minería,Cobre,126,143,1872,https://www.argentina.gob.ar/economia/rigi
-2036,Minería,Litio,0,143,1872,https://www.argentina.gob.ar/economia/rigi
-2036,Minería,Oro y Plata,17,143,1872,https://www.argentina.gob.ar/economia/rigi
-2036,Petróleo y Gas,Midstream,702,1729,1872,https://www.argentina.gob.ar/economia/rigi
-2036,Petróleo y Gas,Upstream,1027,1729,1872,https://www.argentina.gob.ar/economia/rigi
-2036,Siderurgia,Siderurgia,0,0,1872,https://www.argentina.gob.ar/economia/rigi
-2037,Energía Eléctrica,Energía Eléctrica,0,0,1705,https://www.argentina.gob.ar/economia/rigi
-2037,Infraestructura,Puerto,0,0,1705,https://www.argentina.gob.ar/economia/rigi
-2037,Minería,Cobre,141,162,1705,https://www.argentina.gob.ar/economia/rigi
-2037,Minería,Litio,0,162,1705,https://www.argentina.gob.ar/economia/rigi
-2037,Minería,Oro y Plata,21,162,1705,https://www.argentina.gob.ar/economia/rigi
-2037,Petróleo y Gas,Midstream,706,1543,1705,https://www.argentina.gob.ar/economia/rigi
-2037,Petróleo y Gas,Upstream,837,1543,1705,https://www.argentina.gob.ar/economia/rigi
-2037,Siderurgia,Siderurgia,0,0,1705,https://www.argentina.gob.ar/economia/rigi
-2038,Energía Eléctrica,Energía Eléctrica,0,0,1625,https://www.argentina.gob.ar/economia/rigi
-2038,Infraestructura,Puerto,0,0,1625,https://www.argentina.gob.ar/economia/rigi
-2038,Minería,Cobre,116,134,1625,https://www.argentina.gob.ar/economia/rigi
-2038,Minería,Litio,0,134,1625,https://www.argentina.gob.ar/economia/rigi
-2038,Minería,Oro y Plata,18,134,1625,https://www.argentina.gob.ar/economia/rigi
-2038,Petróleo y Gas,Midstream,711,1491,1625,https://www.argentina.gob.ar/economia/rigi
-2038,Petróleo y Gas,Upstream,780,1491,1625,https://www.argentina.gob.ar/economia/rigi
-2038,Siderurgia,Siderurgia,0,0,1625,https://www.argentina.gob.ar/economia/rigi
-2039,Energía Eléctrica,Energía Eléctrica,0,0,1748,https://www.argentina.gob.ar/economia/rigi
-2039,Infraestructura,Puerto,0,0,1748,https://www.argentina.gob.ar/economia/rigi
-2039,Minería,Cobre,127,145,1748,https://www.argentina.gob.ar/economia/rigi
-2039,Minería,Litio,0,145,1748,https://www.argentina.gob.ar/economia/rigi
-2039,Minería,Oro y Plata,18,145,1748,https://www.argentina.gob.ar/economia/rigi
-2039,Petróleo y Gas,Midstream,716,1603,1748,https://www.argentina.gob.ar/economia/rigi
-2039,Petróleo y Gas,Upstream,887,1603,1748,https://www.argentina.gob.ar/economia/rigi
-2039,Siderurgia,Siderurgia,0,0,1748,https://www.argentina.gob.ar/economia/rigi
-2040,Energía Eléctrica,Energía Eléctrica,0,0,1913,https://www.argentina.gob.ar/economia/rigi
-2040,Infraestructura,Puerto,0,0,1913,https://www.argentina.gob.ar/economia/rigi
-2040,Minería,Cobre,126,140,1913,https://www.argentina.gob.ar/economia/rigi
-2040,Minería,Litio,0,140,1913,https://www.argentina.gob.ar/economia/rigi
-2040,Minería,Oro y Plata,14,140,1913,https://www.argentina.gob.ar/economia/rigi
-2040,Petróleo y Gas,Midstream,720,1773,1913,https://www.argentina.gob.ar/economia/rigi
-2040,Petróleo y Gas,Upstream,1053,1773,1913,https://www.argentina.gob.ar/economia/rigi
-2040,Siderurgia,Siderurgia,0,0,1913,https://www.argentina.gob.ar/economia/rigi
-2041,Energía Eléctrica,Energía Eléctrica,0,0,1845,https://www.argentina.gob.ar/economia/rigi
-2041,Infraestructura,Puerto,0,0,1845,https://www.argentina.gob.ar/economia/rigi
-2041,Minería,Cobre,172,188,1845,https://www.argentina.gob.ar/economia/rigi
-2041,Minería,Litio,0,188,1845,https://www.argentina.gob.ar/economia/rigi
-2041,Minería,Oro y Plata,16,188,1845,https://www.argentina.gob.ar/economia/rigi
-2041,Petróleo y Gas,Midstream,725,1657,1845,https://www.argentina.gob.ar/economia/rigi
-2041,Petróleo y Gas,Upstream,932,1657,1845,https://www.argentina.gob.ar/economia/rigi
-2041,Siderurgia,Siderurgia,0,0,1845,https://www.argentina.gob.ar/economia/rigi
-2042,Energía Eléctrica,Energía Eléctrica,0,0,1090,https://www.argentina.gob.ar/economia/rigi
-2042,Infraestructura,Puerto,0,0,1090,https://www.argentina.gob.ar/economia/rigi
-2042,Minería,Cobre,208,227,1090,https://www.argentina.gob.ar/economia/rigi
-2042,Minería,Litio,0,227,1090,https://www.argentina.gob.ar/economia/rigi
-2042,Minería,Oro y Plata,19,227,1090,https://www.argentina.gob.ar/economia/rigi
-2042,Petróleo y Gas,Midstream,730,863,1090,https://www.argentina.gob.ar/economia/rigi
-2042,Petróleo y Gas,Upstream,133,863,1090,https://www.argentina.gob.ar/economia/rigi
-2042,Siderurgia,Siderurgia,0,0,1090,https://www.argentina.gob.ar/economia/rigi
-2043,Energía Eléctrica,Energía Eléctrica,0,0,977,https://www.argentina.gob.ar/economia/rigi
-2043,Infraestructura,Puerto,0,0,977,https://www.argentina.gob.ar/economia/rigi
-2043,Minería,Cobre,180,242,977,https://www.argentina.gob.ar/economia/rigi
-2043,Minería,Litio,0,242,977,https://www.argentina.gob.ar/economia/rigi
-2043,Minería,Oro y Plata,62,242,977,https://www.argentina.gob.ar/economia/rigi
-2043,Petróleo y Gas,Midstream,735,735,977,https://www.argentina.gob.ar/economia/rigi
-2043,Petróleo y Gas,Upstream,0,735,977,https://www.argentina.gob.ar/economia/rigi
-2043,Siderurgia,Siderurgia,0,0,977,https://www.argentina.gob.ar/economia/rigi
-2044,Energía Eléctrica,Energía Eléctrica,0,0,1180,https://www.argentina.gob.ar/economia/rigi
-2044,Infraestructura,Puerto,0,0,1180,https://www.argentina.gob.ar/economia/rigi
-2044,Minería,Cobre,280,307,1180,https://www.argentina.gob.ar/economia/rigi
-2044,Minería,Litio,0,307,1180,https://www.argentina.gob.ar/economia/rigi
-2044,Minería,Oro y Plata,27,307,1180,https://www.argentina.gob.ar/economia/rigi
-2044,Petróleo y Gas,Midstream,740,873,1180,https://www.argentina.gob.ar/economia/rigi
-2044,Petróleo y Gas,Upstream,133,873,1180,https://www.argentina.gob.ar/economia/rigi
-2044,Siderurgia,Siderurgia,0,0,1180,https://www.argentina.gob.ar/economia/rigi
-2045,Energía Eléctrica,Energía Eléctrica,0,0,1041,https://www.argentina.gob.ar/economia/rigi
-2045,Infraestructura,Puerto,0,0,1041,https://www.argentina.gob.ar/economia/rigi
-2045,Minería,Cobre,136,163,1041,https://www.argentina.gob.ar/economia/rigi
-2045,Minería,Litio,0,163,1041,https://www.argentina.gob.ar/economia/rigi
-2045,Minería,Oro y Plata,27,163,1041,https://www.argentina.gob.ar/economia/rigi
-2045,Petróleo y Gas,Midstream,745,878,1041,https://www.argentina.gob.ar/economia/rigi
-2045,Petróleo y Gas,Upstream,133,878,1041,https://www.argentina.gob.ar/economia/rigi
-2045,Siderurgia,Siderurgia,0,0,1041,https://www.argentina.gob.ar/economia/rigi
-2046,Energía Eléctrica,Energía Eléctrica,0,0,958,https://www.argentina.gob.ar/economia/rigi
-2046,Infraestructura,Puerto,0,0,958,https://www.argentina.gob.ar/economia/rigi
-2046,Minería,Cobre,47,74,958,https://www.argentina.gob.ar/economia/rigi
-2046,Minería,Litio,0,74,958,https://www.argentina.gob.ar/economia/rigi
-2046,Minería,Oro y Plata,27,74,958,https://www.argentina.gob.ar/economia/rigi
-2046,Petróleo y Gas,Midstream,751,884,958,https://www.argentina.gob.ar/economia/rigi
-2046,Petróleo y Gas,Upstream,133,884,958,https://www.argentina.gob.ar/economia/rigi
-2046,Siderurgia,Siderurgia,0,0,958,https://www.argentina.gob.ar/economia/rigi
-2047,Energía Eléctrica,Energía Eléctrica,0,0,944,https://www.argentina.gob.ar/economia/rigi
-2047,Infraestructura,Puerto,0,0,944,https://www.argentina.gob.ar/economia/rigi
-2047,Minería,Cobre,47,54,944,https://www.argentina.gob.ar/economia/rigi
-2047,Minería,Litio,0,54,944,https://www.argentina.gob.ar/economia/rigi
-2047,Minería,Oro y Plata,7,54,944,https://www.argentina.gob.ar/economia/rigi
-2047,Petróleo y Gas,Midstream,757,890,944,https://www.argentina.gob.ar/economia/rigi
-2047,Petróleo y Gas,Upstream,133,890,944,https://www.argentina.gob.ar/economia/rigi
-2047,Siderurgia,Siderurgia,0,0,944,https://www.argentina.gob.ar/economia/rigi
-2048,Energía Eléctrica,Energía Eléctrica,0,0,620,https://www.argentina.gob.ar/economia/rigi
-2048,Infraestructura,Puerto,0,0,620,https://www.argentina.gob.ar/economia/rigi
-2048,Minería,Cobre,44,51,620,https://www.argentina.gob.ar/economia/rigi
-2048,Minería,Litio,0,51,620,https://www.argentina.gob.ar/economia/rigi
-2048,Minería,Oro y Plata,7,51,620,https://www.argentina.gob.ar/economia/rigi
-2048,Petróleo y Gas,Midstream,436,569,620,https://www.argentina.gob.ar/economia/rigi
-2048,Petróleo y Gas,Upstream,133,569,620,https://www.argentina.gob.ar/economia/rigi
-2048,Siderurgia,Siderurgia,0,0,620,https://www.argentina.gob.ar/economia/rigi
-2049,Energía Eléctrica,Energía Eléctrica,0,0,177,https://www.argentina.gob.ar/economia/rigi
-2049,Infraestructura,Puerto,0,0,177,https://www.argentina.gob.ar/economia/rigi
-2049,Minería,Cobre,37,44,177,https://www.argentina.gob.ar/economia/rigi
-2049,Minería,Litio,0,44,177,https://www.argentina.gob.ar/economia/rigi
-2049,Minería,Oro y Plata,7,44,177,https://www.argentina.gob.ar/economia/rigi
-2049,Petróleo y Gas,Midstream,0,133,177,https://www.argentina.gob.ar/economia/rigi
-2049,Petróleo y Gas,Upstream,133,133,177,https://www.argentina.gob.ar/economia/rigi
-2049,Siderurgia,Siderurgia,0,0,177,https://www.argentina.gob.ar/economia/rigi
-2050,Energía Eléctrica,Energía Eléctrica,0,0,150,https://www.argentina.gob.ar/economia/rigi
-2050,Infraestructura,Puerto,0,0,150,https://www.argentina.gob.ar/economia/rigi
-2050,Minería,Cobre,10,17,150,https://www.argentina.gob.ar/economia/rigi
-2050,Minería,Litio,0,17,150,https://www.argentina.gob.ar/economia/rigi
-2050,Minería,Oro y Plata,7,17,150,https://www.argentina.gob.ar/economia/rigi
-2050,Petróleo y Gas,Midstream,0,133,150,https://www.argentina.gob.ar/economia/rigi
-2050,Petróleo y Gas,Upstream,133,133,150,https://www.argentina.gob.ar/economia/rigi
-2050,Siderurgia,Siderurgia,0,0,150,https://www.argentina.gob.ar/economia/rigi
+2024,Energía Eléctrica,Energía Eléctrica,55,55,658,https://www.argentina.gob.ar/economia/rigi
+2024,Infraestructura,Puerto,0,0,658,https://www.argentina.gob.ar/economia/rigi
+2024,Minería,Cobre,124,542,658,https://www.argentina.gob.ar/economia/rigi
+2024,Minería,Litio,374,542,658,https://www.argentina.gob.ar/economia/rigi
+2024,Minería,Oro y Plata,44,542,658,https://www.argentina.gob.ar/economia/rigi
+2024,Petróleo y Gas,Fertilizantes,0,61,658,https://www.argentina.gob.ar/economia/rigi
+2024,Petróleo y Gas,Midstream,46,61,658,https://www.argentina.gob.ar/economia/rigi
+2024,Petróleo y Gas,Upstream,15,61,658,https://www.argentina.gob.ar/economia/rigi
+2024,Siderurgia,Siderurgia,0,0,658,https://www.argentina.gob.ar/economia/rigi
+2024,Tecnología,tecnologia,0,0,658,https://www.argentina.gob.ar/economia/rigi
+2025,Energía Eléctrica,Energía Eléctrica,322,322,4265,https://www.argentina.gob.ar/economia/rigi
+2025,Infraestructura,Puerto,92,92,4265,https://www.argentina.gob.ar/economia/rigi
+2025,Minería,Cobre,440,1493,4265,https://www.argentina.gob.ar/economia/rigi
+2025,Minería,Litio,948,1493,4265,https://www.argentina.gob.ar/economia/rigi
+2025,Minería,Oro y Plata,105,1493,4265,https://www.argentina.gob.ar/economia/rigi
+2025,Petróleo y Gas,Fertilizantes,0,2276,4265,https://www.argentina.gob.ar/economia/rigi
+2025,Petróleo y Gas,Midstream,1597,2276,4265,https://www.argentina.gob.ar/economia/rigi
+2025,Petróleo y Gas,Upstream,679,2276,4265,https://www.argentina.gob.ar/economia/rigi
+2025,Siderurgia,Siderurgia,82,82,4265,https://www.argentina.gob.ar/economia/rigi
+2025,Tecnología,tecnologia,0,0,4265,https://www.argentina.gob.ar/economia/rigi
+2026,Energía Eléctrica,Energía Eléctrica,277,277,8794,https://www.argentina.gob.ar/economia/rigi
+2026,Infraestructura,Puerto,74,74,8794,https://www.argentina.gob.ar/economia/rigi
+2026,Minería,Cobre,1013,2630,8794,https://www.argentina.gob.ar/economia/rigi
+2026,Minería,Litio,1358,2630,8794,https://www.argentina.gob.ar/economia/rigi
+2026,Minería,Oro y Plata,259,2630,8794,https://www.argentina.gob.ar/economia/rigi
+2026,Petróleo y Gas,Fertilizantes,527,5673,8794,https://www.argentina.gob.ar/economia/rigi
+2026,Petróleo y Gas,Midstream,3226,5673,8794,https://www.argentina.gob.ar/economia/rigi
+2026,Petróleo y Gas,Upstream,1920,5673,8794,https://www.argentina.gob.ar/economia/rigi
+2026,Siderurgia,Siderurgia,130,130,8794,https://www.argentina.gob.ar/economia/rigi
+2026,Tecnología,tecnologia,10,10,8794,https://www.argentina.gob.ar/economia/rigi
+2027,Energía Eléctrica,Energía Eléctrica,39,39,14631,https://www.argentina.gob.ar/economia/rigi
+2027,Infraestructura,Puerto,64,64,14631,https://www.argentina.gob.ar/economia/rigi
+2027,Minería,Cobre,2474,3987,14631,https://www.argentina.gob.ar/economia/rigi
+2027,Minería,Litio,1141,3987,14631,https://www.argentina.gob.ar/economia/rigi
+2027,Minería,Oro y Plata,372,3987,14631,https://www.argentina.gob.ar/economia/rigi
+2027,Petróleo y Gas,Fertilizantes,578,10346,14631,https://www.argentina.gob.ar/economia/rigi
+2027,Petróleo y Gas,Midstream,6668,10346,14631,https://www.argentina.gob.ar/economia/rigi
+2027,Petróleo y Gas,Upstream,3100,10346,14631,https://www.argentina.gob.ar/economia/rigi
+2027,Siderurgia,Siderurgia,66,66,14631,https://www.argentina.gob.ar/economia/rigi
+2027,Tecnología,tecnologia,129,129,14631,https://www.argentina.gob.ar/economia/rigi
+2028,Energía Eléctrica,Energía Eléctrica,0,0,18280,https://www.argentina.gob.ar/economia/rigi
+2028,Infraestructura,Puerto,24,24,18280,https://www.argentina.gob.ar/economia/rigi
+2028,Minería,Cobre,3730,4859,18280,https://www.argentina.gob.ar/economia/rigi
+2028,Minería,Litio,749,4859,18280,https://www.argentina.gob.ar/economia/rigi
+2028,Minería,Oro y Plata,380,4859,18280,https://www.argentina.gob.ar/economia/rigi
+2028,Petróleo y Gas,Fertilizantes,1175,13107,18280,https://www.argentina.gob.ar/economia/rigi
+2028,Petróleo y Gas,Midstream,7939,13107,18280,https://www.argentina.gob.ar/economia/rigi
+2028,Petróleo y Gas,Upstream,3993,13107,18280,https://www.argentina.gob.ar/economia/rigi
+2028,Siderurgia,Siderurgia,8,8,18280,https://www.argentina.gob.ar/economia/rigi
+2028,Tecnología,tecnologia,282,282,18280,https://www.argentina.gob.ar/economia/rigi
+2029,Energía Eléctrica,Energía Eléctrica,0,0,15382,https://www.argentina.gob.ar/economia/rigi
+2029,Infraestructura,Puerto,21,21,15382,https://www.argentina.gob.ar/economia/rigi
+2029,Minería,Cobre,3531,3966,15382,https://www.argentina.gob.ar/economia/rigi
+2029,Minería,Litio,229,3966,15382,https://www.argentina.gob.ar/economia/rigi
+2029,Minería,Oro y Plata,206,3966,15382,https://www.argentina.gob.ar/economia/rigi
+2029,Petróleo y Gas,Fertilizantes,413,10711,15382,https://www.argentina.gob.ar/economia/rigi
+2029,Petróleo y Gas,Midstream,6899,10711,15382,https://www.argentina.gob.ar/economia/rigi
+2029,Petróleo y Gas,Upstream,3399,10711,15382,https://www.argentina.gob.ar/economia/rigi
+2029,Siderurgia,Siderurgia,0,0,15382,https://www.argentina.gob.ar/economia/rigi
+2029,Tecnología,tecnologia,684,684,15382,https://www.argentina.gob.ar/economia/rigi
+2030,Energía Eléctrica,Energía Eléctrica,0,0,10615,https://www.argentina.gob.ar/economia/rigi
+2030,Infraestructura,Puerto,2,2,10615,https://www.argentina.gob.ar/economia/rigi
+2030,Minería,Cobre,3497,3724,10615,https://www.argentina.gob.ar/economia/rigi
+2030,Minería,Litio,190,3724,10615,https://www.argentina.gob.ar/economia/rigi
+2030,Minería,Oro y Plata,37,3724,10615,https://www.argentina.gob.ar/economia/rigi
+2030,Petróleo y Gas,Fertilizantes,0,6651,10615,https://www.argentina.gob.ar/economia/rigi
+2030,Petróleo y Gas,Midstream,4225,6651,10615,https://www.argentina.gob.ar/economia/rigi
+2030,Petróleo y Gas,Upstream,2426,6651,10615,https://www.argentina.gob.ar/economia/rigi
+2030,Siderurgia,Siderurgia,0,0,10615,https://www.argentina.gob.ar/economia/rigi
+2030,Tecnología,tecnologia,238,238,10615,https://www.argentina.gob.ar/economia/rigi
+2031,Energía Eléctrica,Energía Eléctrica,0,0,6407,https://www.argentina.gob.ar/economia/rigi
+2031,Infraestructura,Puerto,0,0,6407,https://www.argentina.gob.ar/economia/rigi
+2031,Minería,Cobre,1923,2282,6407,https://www.argentina.gob.ar/economia/rigi
+2031,Minería,Litio,339,2282,6407,https://www.argentina.gob.ar/economia/rigi
+2031,Minería,Oro y Plata,20,2282,6407,https://www.argentina.gob.ar/economia/rigi
+2031,Petróleo y Gas,Fertilizantes,0,4125,6407,https://www.argentina.gob.ar/economia/rigi
+2031,Petróleo y Gas,Midstream,743,4125,6407,https://www.argentina.gob.ar/economia/rigi
+2031,Petróleo y Gas,Upstream,3382,4125,6407,https://www.argentina.gob.ar/economia/rigi
+2031,Siderurgia,Siderurgia,0,0,6407,https://www.argentina.gob.ar/economia/rigi
+2031,Tecnología,tecnologia,0,0,6407,https://www.argentina.gob.ar/economia/rigi
+2032,Energía Eléctrica,Energía Eléctrica,0,0,4279,https://www.argentina.gob.ar/economia/rigi
+2032,Infraestructura,Puerto,0,0,4279,https://www.argentina.gob.ar/economia/rigi
+2032,Minería,Cobre,201,606,4279,https://www.argentina.gob.ar/economia/rigi
+2032,Minería,Litio,384,606,4279,https://www.argentina.gob.ar/economia/rigi
+2032,Minería,Oro y Plata,21,606,4279,https://www.argentina.gob.ar/economia/rigi
+2032,Petróleo y Gas,Fertilizantes,0,3673,4279,https://www.argentina.gob.ar/economia/rigi
+2032,Petróleo y Gas,Midstream,743,3673,4279,https://www.argentina.gob.ar/economia/rigi
+2032,Petróleo y Gas,Upstream,2930,3673,4279,https://www.argentina.gob.ar/economia/rigi
+2032,Siderurgia,Siderurgia,0,0,4279,https://www.argentina.gob.ar/economia/rigi
+2032,Tecnología,tecnologia,0,0,4279,https://www.argentina.gob.ar/economia/rigi
+2033,Energía Eléctrica,Energía Eléctrica,0,0,3302,https://www.argentina.gob.ar/economia/rigi
+2033,Infraestructura,Puerto,0,0,3302,https://www.argentina.gob.ar/economia/rigi
+2033,Minería,Cobre,106,195,3302,https://www.argentina.gob.ar/economia/rigi
+2033,Minería,Litio,75,195,3302,https://www.argentina.gob.ar/economia/rigi
+2033,Minería,Oro y Plata,14,195,3302,https://www.argentina.gob.ar/economia/rigi
+2033,Petróleo y Gas,Fertilizantes,0,3107,3302,https://www.argentina.gob.ar/economia/rigi
+2033,Petróleo y Gas,Midstream,747,3107,3302,https://www.argentina.gob.ar/economia/rigi
+2033,Petróleo y Gas,Upstream,2360,3107,3302,https://www.argentina.gob.ar/economia/rigi
+2033,Siderurgia,Siderurgia,0,0,3302,https://www.argentina.gob.ar/economia/rigi
+2033,Tecnología,tecnologia,0,0,3302,https://www.argentina.gob.ar/economia/rigi
+2034,Energía Eléctrica,Energía Eléctrica,0,0,3483,https://www.argentina.gob.ar/economia/rigi
+2034,Infraestructura,Puerto,0,0,3483,https://www.argentina.gob.ar/economia/rigi
+2034,Minería,Cobre,229,247,3483,https://www.argentina.gob.ar/economia/rigi
+2034,Minería,Litio,0,247,3483,https://www.argentina.gob.ar/economia/rigi
+2034,Minería,Oro y Plata,18,247,3483,https://www.argentina.gob.ar/economia/rigi
+2034,Petróleo y Gas,Fertilizantes,0,3236,3483,https://www.argentina.gob.ar/economia/rigi
+2034,Petróleo y Gas,Midstream,751,3236,3483,https://www.argentina.gob.ar/economia/rigi
+2034,Petróleo y Gas,Upstream,2485,3236,3483,https://www.argentina.gob.ar/economia/rigi
+2034,Siderurgia,Siderurgia,0,0,3483,https://www.argentina.gob.ar/economia/rigi
+2034,Tecnología,tecnologia,0,0,3483,https://www.argentina.gob.ar/economia/rigi
+2035,Energía Eléctrica,Energía Eléctrica,0,0,3066,https://www.argentina.gob.ar/economia/rigi
+2035,Infraestructura,Puerto,0,0,3066,https://www.argentina.gob.ar/economia/rigi
+2035,Minería,Cobre,119,141,3066,https://www.argentina.gob.ar/economia/rigi
+2035,Minería,Litio,0,141,3066,https://www.argentina.gob.ar/economia/rigi
+2035,Minería,Oro y Plata,22,141,3066,https://www.argentina.gob.ar/economia/rigi
+2035,Petróleo y Gas,Fertilizantes,0,2925,3066,https://www.argentina.gob.ar/economia/rigi
+2035,Petróleo y Gas,Midstream,756,2925,3066,https://www.argentina.gob.ar/economia/rigi
+2035,Petróleo y Gas,Upstream,2169,2925,3066,https://www.argentina.gob.ar/economia/rigi
+2035,Siderurgia,Siderurgia,0,0,3066,https://www.argentina.gob.ar/economia/rigi
+2035,Tecnología,tecnologia,0,0,3066,https://www.argentina.gob.ar/economia/rigi
+2036,Energía Eléctrica,Energía Eléctrica,0,0,3070,https://www.argentina.gob.ar/economia/rigi
+2036,Infraestructura,Puerto,0,0,3070,https://www.argentina.gob.ar/economia/rigi
+2036,Minería,Cobre,126,143,3070,https://www.argentina.gob.ar/economia/rigi
+2036,Minería,Litio,0,143,3070,https://www.argentina.gob.ar/economia/rigi
+2036,Minería,Oro y Plata,17,143,3070,https://www.argentina.gob.ar/economia/rigi
+2036,Petróleo y Gas,Fertilizantes,0,2927,3070,https://www.argentina.gob.ar/economia/rigi
+2036,Petróleo y Gas,Midstream,760,2927,3070,https://www.argentina.gob.ar/economia/rigi
+2036,Petróleo y Gas,Upstream,2167,2927,3070,https://www.argentina.gob.ar/economia/rigi
+2036,Siderurgia,Siderurgia,0,0,3070,https://www.argentina.gob.ar/economia/rigi
+2036,Tecnología,tecnologia,0,0,3070,https://www.argentina.gob.ar/economia/rigi
+2037,Energía Eléctrica,Energía Eléctrica,0,0,2844,https://www.argentina.gob.ar/economia/rigi
+2037,Infraestructura,Puerto,0,0,2844,https://www.argentina.gob.ar/economia/rigi
+2037,Minería,Cobre,141,162,2844,https://www.argentina.gob.ar/economia/rigi
+2037,Minería,Litio,0,162,2844,https://www.argentina.gob.ar/economia/rigi
+2037,Minería,Oro y Plata,21,162,2844,https://www.argentina.gob.ar/economia/rigi
+2037,Petróleo y Gas,Fertilizantes,0,2682,2844,https://www.argentina.gob.ar/economia/rigi
+2037,Petróleo y Gas,Midstream,764,2682,2844,https://www.argentina.gob.ar/economia/rigi
+2037,Petróleo y Gas,Upstream,1918,2682,2844,https://www.argentina.gob.ar/economia/rigi
+2037,Siderurgia,Siderurgia,0,0,2844,https://www.argentina.gob.ar/economia/rigi
+2037,Tecnología,tecnologia,0,0,2844,https://www.argentina.gob.ar/economia/rigi
+2038,Energía Eléctrica,Energía Eléctrica,0,0,2749,https://www.argentina.gob.ar/economia/rigi
+2038,Infraestructura,Puerto,0,0,2749,https://www.argentina.gob.ar/economia/rigi
+2038,Minería,Cobre,116,134,2749,https://www.argentina.gob.ar/economia/rigi
+2038,Minería,Litio,0,134,2749,https://www.argentina.gob.ar/economia/rigi
+2038,Minería,Oro y Plata,18,134,2749,https://www.argentina.gob.ar/economia/rigi
+2038,Petróleo y Gas,Fertilizantes,0,2615,2749,https://www.argentina.gob.ar/economia/rigi
+2038,Petróleo y Gas,Midstream,769,2615,2749,https://www.argentina.gob.ar/economia/rigi
+2038,Petróleo y Gas,Upstream,1846,2615,2749,https://www.argentina.gob.ar/economia/rigi
+2038,Siderurgia,Siderurgia,0,0,2749,https://www.argentina.gob.ar/economia/rigi
+2038,Tecnología,tecnologia,0,0,2749,https://www.argentina.gob.ar/economia/rigi
+2039,Energía Eléctrica,Energía Eléctrica,0,0,2818,https://www.argentina.gob.ar/economia/rigi
+2039,Infraestructura,Puerto,0,0,2818,https://www.argentina.gob.ar/economia/rigi
+2039,Minería,Cobre,127,145,2818,https://www.argentina.gob.ar/economia/rigi
+2039,Minería,Litio,0,145,2818,https://www.argentina.gob.ar/economia/rigi
+2039,Minería,Oro y Plata,18,145,2818,https://www.argentina.gob.ar/economia/rigi
+2039,Petróleo y Gas,Fertilizantes,0,2673,2818,https://www.argentina.gob.ar/economia/rigi
+2039,Petróleo y Gas,Midstream,774,2673,2818,https://www.argentina.gob.ar/economia/rigi
+2039,Petróleo y Gas,Upstream,1899,2673,2818,https://www.argentina.gob.ar/economia/rigi
+2039,Siderurgia,Siderurgia,0,0,2818,https://www.argentina.gob.ar/economia/rigi
+2039,Tecnología,tecnologia,0,0,2818,https://www.argentina.gob.ar/economia/rigi
+2040,Energía Eléctrica,Energía Eléctrica,0,0,3304,https://www.argentina.gob.ar/economia/rigi
+2040,Infraestructura,Puerto,0,0,3304,https://www.argentina.gob.ar/economia/rigi
+2040,Minería,Cobre,126,140,3304,https://www.argentina.gob.ar/economia/rigi
+2040,Minería,Litio,0,140,3304,https://www.argentina.gob.ar/economia/rigi
+2040,Minería,Oro y Plata,14,140,3304,https://www.argentina.gob.ar/economia/rigi
+2040,Petróleo y Gas,Fertilizantes,0,3164,3304,https://www.argentina.gob.ar/economia/rigi
+2040,Petróleo y Gas,Midstream,778,3164,3304,https://www.argentina.gob.ar/economia/rigi
+2040,Petróleo y Gas,Upstream,2386,3164,3304,https://www.argentina.gob.ar/economia/rigi
+2040,Siderurgia,Siderurgia,0,0,3304,https://www.argentina.gob.ar/economia/rigi
+2040,Tecnología,tecnologia,0,0,3304,https://www.argentina.gob.ar/economia/rigi
+2041,Energía Eléctrica,Energía Eléctrica,0,0,2725,https://www.argentina.gob.ar/economia/rigi
+2041,Infraestructura,Puerto,0,0,2725,https://www.argentina.gob.ar/economia/rigi
+2041,Minería,Cobre,172,188,2725,https://www.argentina.gob.ar/economia/rigi
+2041,Minería,Litio,0,188,2725,https://www.argentina.gob.ar/economia/rigi
+2041,Minería,Oro y Plata,16,188,2725,https://www.argentina.gob.ar/economia/rigi
+2041,Petróleo y Gas,Fertilizantes,0,2537,2725,https://www.argentina.gob.ar/economia/rigi
+2041,Petróleo y Gas,Midstream,783,2537,2725,https://www.argentina.gob.ar/economia/rigi
+2041,Petróleo y Gas,Upstream,1754,2537,2725,https://www.argentina.gob.ar/economia/rigi
+2041,Siderurgia,Siderurgia,0,0,2725,https://www.argentina.gob.ar/economia/rigi
+2041,Tecnología,tecnologia,0,0,2725,https://www.argentina.gob.ar/economia/rigi
+2042,Energía Eléctrica,Energía Eléctrica,0,0,2143,https://www.argentina.gob.ar/economia/rigi
+2042,Infraestructura,Puerto,0,0,2143,https://www.argentina.gob.ar/economia/rigi
+2042,Minería,Cobre,208,227,2143,https://www.argentina.gob.ar/economia/rigi
+2042,Minería,Litio,0,227,2143,https://www.argentina.gob.ar/economia/rigi
+2042,Minería,Oro y Plata,19,227,2143,https://www.argentina.gob.ar/economia/rigi
+2042,Petróleo y Gas,Fertilizantes,0,1916,2143,https://www.argentina.gob.ar/economia/rigi
+2042,Petróleo y Gas,Midstream,788,1916,2143,https://www.argentina.gob.ar/economia/rigi
+2042,Petróleo y Gas,Upstream,1128,1916,2143,https://www.argentina.gob.ar/economia/rigi
+2042,Siderurgia,Siderurgia,0,0,2143,https://www.argentina.gob.ar/economia/rigi
+2042,Tecnología,tecnologia,0,0,2143,https://www.argentina.gob.ar/economia/rigi
+2043,Energía Eléctrica,Energía Eléctrica,0,0,2462,https://www.argentina.gob.ar/economia/rigi
+2043,Infraestructura,Puerto,0,0,2462,https://www.argentina.gob.ar/economia/rigi
+2043,Minería,Cobre,180,242,2462,https://www.argentina.gob.ar/economia/rigi
+2043,Minería,Litio,0,242,2462,https://www.argentina.gob.ar/economia/rigi
+2043,Minería,Oro y Plata,62,242,2462,https://www.argentina.gob.ar/economia/rigi
+2043,Petróleo y Gas,Fertilizantes,0,2220,2462,https://www.argentina.gob.ar/economia/rigi
+2043,Petróleo y Gas,Midstream,793,2220,2462,https://www.argentina.gob.ar/economia/rigi
+2043,Petróleo y Gas,Upstream,1427,2220,2462,https://www.argentina.gob.ar/economia/rigi
+2043,Siderurgia,Siderurgia,0,0,2462,https://www.argentina.gob.ar/economia/rigi
+2043,Tecnología,tecnologia,0,0,2462,https://www.argentina.gob.ar/economia/rigi
+2044,Energía Eléctrica,Energía Eléctrica,0,0,2326,https://www.argentina.gob.ar/economia/rigi
+2044,Infraestructura,Puerto,0,0,2326,https://www.argentina.gob.ar/economia/rigi
+2044,Minería,Cobre,280,307,2326,https://www.argentina.gob.ar/economia/rigi
+2044,Minería,Litio,0,307,2326,https://www.argentina.gob.ar/economia/rigi
+2044,Minería,Oro y Plata,27,307,2326,https://www.argentina.gob.ar/economia/rigi
+2044,Petróleo y Gas,Fertilizantes,0,2019,2326,https://www.argentina.gob.ar/economia/rigi
+2044,Petróleo y Gas,Midstream,798,2019,2326,https://www.argentina.gob.ar/economia/rigi
+2044,Petróleo y Gas,Upstream,1221,2019,2326,https://www.argentina.gob.ar/economia/rigi
+2044,Siderurgia,Siderurgia,0,0,2326,https://www.argentina.gob.ar/economia/rigi
+2044,Tecnología,tecnologia,0,0,2326,https://www.argentina.gob.ar/economia/rigi
+2045,Energía Eléctrica,Energía Eléctrica,0,0,2195,https://www.argentina.gob.ar/economia/rigi
+2045,Infraestructura,Puerto,0,0,2195,https://www.argentina.gob.ar/economia/rigi
+2045,Minería,Cobre,136,163,2195,https://www.argentina.gob.ar/economia/rigi
+2045,Minería,Litio,0,163,2195,https://www.argentina.gob.ar/economia/rigi
+2045,Minería,Oro y Plata,27,163,2195,https://www.argentina.gob.ar/economia/rigi
+2045,Petróleo y Gas,Fertilizantes,0,2032,2195,https://www.argentina.gob.ar/economia/rigi
+2045,Petróleo y Gas,Midstream,803,2032,2195,https://www.argentina.gob.ar/economia/rigi
+2045,Petróleo y Gas,Upstream,1229,2032,2195,https://www.argentina.gob.ar/economia/rigi
+2045,Siderurgia,Siderurgia,0,0,2195,https://www.argentina.gob.ar/economia/rigi
+2045,Tecnología,tecnologia,0,0,2195,https://www.argentina.gob.ar/economia/rigi
+2046,Energía Eléctrica,Energía Eléctrica,0,0,1981,https://www.argentina.gob.ar/economia/rigi
+2046,Infraestructura,Puerto,0,0,1981,https://www.argentina.gob.ar/economia/rigi
+2046,Minería,Cobre,47,74,1981,https://www.argentina.gob.ar/economia/rigi
+2046,Minería,Litio,0,74,1981,https://www.argentina.gob.ar/economia/rigi
+2046,Minería,Oro y Plata,27,74,1981,https://www.argentina.gob.ar/economia/rigi
+2046,Petróleo y Gas,Fertilizantes,0,1907,1981,https://www.argentina.gob.ar/economia/rigi
+2046,Petróleo y Gas,Midstream,809,1907,1981,https://www.argentina.gob.ar/economia/rigi
+2046,Petróleo y Gas,Upstream,1098,1907,1981,https://www.argentina.gob.ar/economia/rigi
+2046,Siderurgia,Siderurgia,0,0,1981,https://www.argentina.gob.ar/economia/rigi
+2046,Tecnología,tecnologia,0,0,1981,https://www.argentina.gob.ar/economia/rigi
+2047,Energía Eléctrica,Energía Eléctrica,0,0,2017,https://www.argentina.gob.ar/economia/rigi
+2047,Infraestructura,Puerto,0,0,2017,https://www.argentina.gob.ar/economia/rigi
+2047,Minería,Cobre,47,54,2017,https://www.argentina.gob.ar/economia/rigi
+2047,Minería,Litio,0,54,2017,https://www.argentina.gob.ar/economia/rigi
+2047,Minería,Oro y Plata,7,54,2017,https://www.argentina.gob.ar/economia/rigi
+2047,Petróleo y Gas,Fertilizantes,0,1963,2017,https://www.argentina.gob.ar/economia/rigi
+2047,Petróleo y Gas,Midstream,815,1963,2017,https://www.argentina.gob.ar/economia/rigi
+2047,Petróleo y Gas,Upstream,1148,1963,2017,https://www.argentina.gob.ar/economia/rigi
+2047,Siderurgia,Siderurgia,0,0,2017,https://www.argentina.gob.ar/economia/rigi
+2047,Tecnología,tecnologia,0,0,2017,https://www.argentina.gob.ar/economia/rigi
+2048,Energía Eléctrica,Energía Eléctrica,0,0,1740,https://www.argentina.gob.ar/economia/rigi
+2048,Infraestructura,Puerto,0,0,1740,https://www.argentina.gob.ar/economia/rigi
+2048,Minería,Cobre,44,51,1740,https://www.argentina.gob.ar/economia/rigi
+2048,Minería,Litio,0,51,1740,https://www.argentina.gob.ar/economia/rigi
+2048,Minería,Oro y Plata,7,51,1740,https://www.argentina.gob.ar/economia/rigi
+2048,Petróleo y Gas,Fertilizantes,0,1689,1740,https://www.argentina.gob.ar/economia/rigi
+2048,Petróleo y Gas,Midstream,494,1689,1740,https://www.argentina.gob.ar/economia/rigi
+2048,Petróleo y Gas,Upstream,1195,1689,1740,https://www.argentina.gob.ar/economia/rigi
+2048,Siderurgia,Siderurgia,0,0,1740,https://www.argentina.gob.ar/economia/rigi
+2048,Tecnología,tecnologia,0,0,1740,https://www.argentina.gob.ar/economia/rigi
+2049,Energía Eléctrica,Energía Eléctrica,0,0,1500,https://www.argentina.gob.ar/economia/rigi
+2049,Infraestructura,Puerto,0,0,1500,https://www.argentina.gob.ar/economia/rigi
+2049,Minería,Cobre,37,44,1500,https://www.argentina.gob.ar/economia/rigi
+2049,Minería,Litio,0,44,1500,https://www.argentina.gob.ar/economia/rigi
+2049,Minería,Oro y Plata,7,44,1500,https://www.argentina.gob.ar/economia/rigi
+2049,Petróleo y Gas,Fertilizantes,0,1456,1500,https://www.argentina.gob.ar/economia/rigi
+2049,Petróleo y Gas,Midstream,58,1456,1500,https://www.argentina.gob.ar/economia/rigi
+2049,Petróleo y Gas,Upstream,1398,1456,1500,https://www.argentina.gob.ar/economia/rigi
+2049,Siderurgia,Siderurgia,0,0,1500,https://www.argentina.gob.ar/economia/rigi
+2049,Tecnología,tecnologia,0,0,1500,https://www.argentina.gob.ar/economia/rigi
+2050,Energía Eléctrica,Energía Eléctrica,0,0,1259,https://www.argentina.gob.ar/economia/rigi
+2050,Infraestructura,Puerto,0,0,1259,https://www.argentina.gob.ar/economia/rigi
+2050,Minería,Cobre,10,17,1259,https://www.argentina.gob.ar/economia/rigi
+2050,Minería,Litio,0,17,1259,https://www.argentina.gob.ar/economia/rigi
+2050,Minería,Oro y Plata,7,17,1259,https://www.argentina.gob.ar/economia/rigi
+2050,Petróleo y Gas,Fertilizantes,0,1242,1259,https://www.argentina.gob.ar/economia/rigi
+2050,Petróleo y Gas,Midstream,58,1242,1259,https://www.argentina.gob.ar/economia/rigi
+2050,Petróleo y Gas,Upstream,1184,1242,1259,https://www.argentina.gob.ar/economia/rigi
+2050,Siderurgia,Siderurgia,0,0,1259,https://www.argentina.gob.ar/economia/rigi
+2050,Tecnología,tecnologia,0,0,1259,https://www.argentina.gob.ar/economia/rigi
 2051,Energía Eléctrica,Energía Eléctrica,0,0,141,https://www.argentina.gob.ar/economia/rigi
 2051,Infraestructura,Puerto,0,0,141,https://www.argentina.gob.ar/economia/rigi
 2051,Minería,Cobre,1,8,141,https://www.argentina.gob.ar/economia/rigi
 2051,Minería,Litio,0,8,141,https://www.argentina.gob.ar/economia/rigi
 2051,Minería,Oro y Plata,7,8,141,https://www.argentina.gob.ar/economia/rigi
+2051,Petróleo y Gas,Fertilizantes,0,133,141,https://www.argentina.gob.ar/economia/rigi
 2051,Petróleo y Gas,Midstream,0,133,141,https://www.argentina.gob.ar/economia/rigi
 2051,Petróleo y Gas,Upstream,133,133,141,https://www.argentina.gob.ar/economia/rigi
 2051,Siderurgia,Siderurgia,0,0,141,https://www.argentina.gob.ar/economia/rigi
+2051,Tecnología,tecnologia,0,0,141,https://www.argentina.gob.ar/economia/rigi
 2052,Energía Eléctrica,Energía Eléctrica,0,0,141,https://www.argentina.gob.ar/economia/rigi
 2052,Infraestructura,Puerto,0,0,141,https://www.argentina.gob.ar/economia/rigi
 2052,Minería,Cobre,1,8,141,https://www.argentina.gob.ar/economia/rigi
 2052,Minería,Litio,0,8,141,https://www.argentina.gob.ar/economia/rigi
 2052,Minería,Oro y Plata,7,8,141,https://www.argentina.gob.ar/economia/rigi
+2052,Petróleo y Gas,Fertilizantes,0,133,141,https://www.argentina.gob.ar/economia/rigi
 2052,Petróleo y Gas,Midstream,0,133,141,https://www.argentina.gob.ar/economia/rigi
 2052,Petróleo y Gas,Upstream,133,133,141,https://www.argentina.gob.ar/economia/rigi
 2052,Siderurgia,Siderurgia,0,0,141,https://www.argentina.gob.ar/economia/rigi
+2052,Tecnología,tecnologia,0,0,141,https://www.argentina.gob.ar/economia/rigi
 2053,Energía Eléctrica,Energía Eléctrica,0,0,192,https://www.argentina.gob.ar/economia/rigi
 2053,Infraestructura,Puerto,0,0,192,https://www.argentina.gob.ar/economia/rigi
 2053,Minería,Cobre,52,59,192,https://www.argentina.gob.ar/economia/rigi
 2053,Minería,Litio,0,59,192,https://www.argentina.gob.ar/economia/rigi
 2053,Minería,Oro y Plata,7,59,192,https://www.argentina.gob.ar/economia/rigi
+2053,Petróleo y Gas,Fertilizantes,0,133,192,https://www.argentina.gob.ar/economia/rigi
 2053,Petróleo y Gas,Midstream,0,133,192,https://www.argentina.gob.ar/economia/rigi
 2053,Petróleo y Gas,Upstream,133,133,192,https://www.argentina.gob.ar/economia/rigi
 2053,Siderurgia,Siderurgia,0,0,192,https://www.argentina.gob.ar/economia/rigi
+2053,Tecnología,tecnologia,0,0,192,https://www.argentina.gob.ar/economia/rigi
 2054,Energía Eléctrica,Energía Eléctrica,0,0,192,https://www.argentina.gob.ar/economia/rigi
 2054,Infraestructura,Puerto,0,0,192,https://www.argentina.gob.ar/economia/rigi
 2054,Minería,Cobre,52,59,192,https://www.argentina.gob.ar/economia/rigi
 2054,Minería,Litio,0,59,192,https://www.argentina.gob.ar/economia/rigi
 2054,Minería,Oro y Plata,7,59,192,https://www.argentina.gob.ar/economia/rigi
+2054,Petróleo y Gas,Fertilizantes,0,133,192,https://www.argentina.gob.ar/economia/rigi
 2054,Petróleo y Gas,Midstream,0,133,192,https://www.argentina.gob.ar/economia/rigi
 2054,Petróleo y Gas,Upstream,133,133,192,https://www.argentina.gob.ar/economia/rigi
 2054,Siderurgia,Siderurgia,0,0,192,https://www.argentina.gob.ar/economia/rigi
+2054,Tecnología,tecnologia,0,0,192,https://www.argentina.gob.ar/economia/rigi
 2055,Energía Eléctrica,Energía Eléctrica,0,0,191,https://www.argentina.gob.ar/economia/rigi
 2055,Infraestructura,Puerto,0,0,191,https://www.argentina.gob.ar/economia/rigi
 2055,Minería,Cobre,51,58,191,https://www.argentina.gob.ar/economia/rigi
 2055,Minería,Litio,0,58,191,https://www.argentina.gob.ar/economia/rigi
 2055,Minería,Oro y Plata,7,58,191,https://www.argentina.gob.ar/economia/rigi
+2055,Petróleo y Gas,Fertilizantes,0,133,191,https://www.argentina.gob.ar/economia/rigi
 2055,Petróleo y Gas,Midstream,0,133,191,https://www.argentina.gob.ar/economia/rigi
 2055,Petróleo y Gas,Upstream,133,133,191,https://www.argentina.gob.ar/economia/rigi
 2055,Siderurgia,Siderurgia,0,0,191,https://www.argentina.gob.ar/economia/rigi
+2055,Tecnología,tecnologia,0,0,191,https://www.argentina.gob.ar/economia/rigi
 2056,Energía Eléctrica,Energía Eléctrica,0,0,228,https://www.argentina.gob.ar/economia/rigi
 2056,Infraestructura,Puerto,0,0,228,https://www.argentina.gob.ar/economia/rigi
 2056,Minería,Cobre,51,95,228,https://www.argentina.gob.ar/economia/rigi
 2056,Minería,Litio,0,95,228,https://www.argentina.gob.ar/economia/rigi
 2056,Minería,Oro y Plata,44,95,228,https://www.argentina.gob.ar/economia/rigi
+2056,Petróleo y Gas,Fertilizantes,0,133,228,https://www.argentina.gob.ar/economia/rigi
 2056,Petróleo y Gas,Midstream,0,133,228,https://www.argentina.gob.ar/economia/rigi
 2056,Petróleo y Gas,Upstream,133,133,228,https://www.argentina.gob.ar/economia/rigi
 2056,Siderurgia,Siderurgia,0,0,228,https://www.argentina.gob.ar/economia/rigi
+2056,Tecnología,tecnologia,0,0,228,https://www.argentina.gob.ar/economia/rigi

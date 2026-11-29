@@ -144,7 +144,7 @@
       } else if (selected.length === 0) {
         summary.textContent = "Ninguno seleccionado";
       } else if (selected.length === 1) {
-        summary.textContent = selected[0].value;
+        summary.textContent = selected[0].labels[0].textContent.trim();
       } else {
         summary.textContent = selected.length + " " + selectedLabel;
       }
